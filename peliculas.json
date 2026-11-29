@@ -1263,5 +1263,30 @@
     "synopsis": "En la estación ferroviaria de una pequeña localidad, varios viajeros comentan con inquietud los crímenes de un asesino en serie que actúa en los alrededores. Mientras la policía lo busca, un periodista conversa con los pasajeros, entre sospechas y secretos.",
     "watch": "https://www.justwatch.com/es/pelicula/deux-heures-a-tuer",
     "review": ""
+  },
+  {
+    "id": 55,
+    "title": "TRES MOMENTOS DE ANGUSTIA",
+    "country": "Francia",
+    "year": 1952,
+    "director": "Henri Verneuil",
+    "actors": "Michel Simon, Raymond Rouleau, John Van Dreelen, Arlette Merry, Alexandre Rignault",
+    "poster": "https://pics.filmaffinity.com/brelan_d_as-386034498-large.jpg",
+    "posterAlternativo": "https://www.cinematerial.com/p/500x/ywv4vycf/brelan-das-belgian-movie-poster.jpg?v=1632986258",
+    "crime": [
+      "asesinato",
+      "desaparicion"
+    ],
+    "tone": [
+      "investigacion",
+      "thriller"
+    ],
+    "genres": [
+      "Cine negro clásico",
+      "Policíaco"
+    ],
+    "synopsis": "Tres casos independientes reúnen a tres célebres detectives de la literatura criminal: el comisario Maigret investiga un asesinato relacionado con el testimonio de un monaguillo; el inspector Wens se enfrenta a una coartada sospechosa; y el agente Lemmy Caution intenta frustrar un secuestro.",
+    "watch": "",
+    "review": ""
   }
 ]
