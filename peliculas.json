@@ -1238,5 +1238,30 @@
     "synopsis": "Una mujer llega a Los Ángeles para convertirse en actriz y conoce a otra que ha perdido la memoria. Su búsqueda de respuestas se transforma en una historia de identidades y sueños inquietantes.",
     "watch": "https://www.justwatch.com/es/pelicula/mulholland-drive",
     "review": ""
+  },
+  {
+    "id": 54,
+    "title": "DOS HORAS PARA MATAR",
+    "country": "Francia, Bélgica",
+    "year": 1966,
+    "director": "Ivan Govar",
+    "actors": "Pierre Brasseur, Michel Simon, Raymond Rouleau, Jean-Roger Caussimon, Catherine Sauvage",
+    "poster": "https://medias.unifrance.org/medias/241/9/133617/format_page/two-hours-to-kill.jpg",
+    "posterAlternativo": "",
+    "crime": [
+      "asesino"
+    ],
+    "tone": [
+      "investigacion",
+      "psicologico",
+      "thriller"
+    ],
+    "genres": [
+      "Cine negro clásico",
+      "Thriller criminal"
+    ],
+    "synopsis": "En la estación ferroviaria de una pequeña localidad, varios viajeros comentan con inquietud los crímenes de un asesino en serie que actúa en los alrededores. Mientras la policía lo busca, un periodista conversa con los pasajeros, entre sospechas y secretos.",
+    "watch": "https://www.justwatch.com/es/pelicula/deux-heures-a-tuer",
+    "review": ""
   }
 ]
