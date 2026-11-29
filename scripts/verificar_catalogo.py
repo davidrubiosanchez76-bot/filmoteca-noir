@@ -7,7 +7,7 @@ p=Path(__file__).resolve().parents[1]/'peliculas.json'
 films=json.loads(p.read_text(encoding='utf-8'))
 C={'asesino','atraco','familiar','corrupcion','conspiracion','mafia','venganza','desaparicion','caza','asesinato','espionaje'}
 T={'thriller','investigacion','psicologico','humor','erotico','judicial'}
-G={'Cine negro clásico','Policíaco','Thriller criminal','Neo-noir','Gánsteres','Drama judicial'}
+G={'Cine negro clásico','Policíaco','Cine de detectives','Thriller criminal','Neo-noir','Gánsteres','Cine de atracos','Cine de espías','Comedia negra','Drama judicial'}
 err=[];seen=set()
 for i,f in enumerate(films):
  name=f.get('title','SIN TÍTULO')
@@ -21,6 +21,8 @@ for i,f in enumerate(films):
   values=f.get(field,[])
   if not isinstance(values,list):err.append(f'{name}: {field} no es lista');continue
   err.extend(f'{name}: {field} contiene etiqueta desconocida: {v}' for v in values if v not in allowed)
+ if not 1<=len(f.get('genres',[]))<=3:err.append(f'{name}: debe tener género principal y un máximo de dos secundarios')
+ if len(f.get('genres',[]))!=len(set(f.get('genres',[]))):err.append(f'{name}: etiquetas de género duplicadas')
  if urlsplit(f.get('poster','')).scheme!='https':err.append(f'{name}: URL de cartel inválida')
  if urlsplit(f.get('watch','')).netloc!='www.justwatch.com':err.append(f'{name}: ¿Dónde verla? no utiliza JustWatch')
 combos={(c,t) for f in films for c in f.get('crime',[]) for t in f.get('tone',[])}
