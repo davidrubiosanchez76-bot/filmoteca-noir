@@ -1,7 +1,7 @@
 {
-  "revisado_utc": "2026-11-23T08:54:38.272143+00:00",
+  "revisado_utc": "2026-11-30T09:02:03.926701+00:00",
   "advertencia": "403/429 pueden ser bloqueos a robots, no prueban que la imagen no aparezca en el navegador.",
-  "total": 54,
+  "total": 56,
   "resultados": [
     {
       "pelicula": "EL PADRINO",
@@ -22,10 +22,10 @@
     {
       "pelicula": "BULLET TRAIN",
       "url": "https://upload.wikimedia.org/wikipedia/pt/thumb/0/08/Bullet_train_filme.jpg/250px-Bullet_train_filme.jpg",
-      "estado": "ok",
-      "http": "200",
-      "tipo": "image/jpeg",
-      "detalle": ""
+      "estado": "bloqueado_o_antibot",
+      "http": "429",
+      "tipo": "",
+      "detalle": "Too Many Requests (015d12c)"
     },
     {
       "pelicula": "The Last Stop in Yuma County",
@@ -134,10 +134,10 @@
     {
       "pelicula": "SED DE MAL",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Touch_of_Evil_%281958_poster%29.jpg",
-      "estado": "ok",
-      "http": "200",
-      "tipo": "image/jpeg",
-      "detalle": ""
+      "estado": "bloqueado_o_antibot",
+      "http": "429",
+      "tipo": "",
+      "detalle": "Too Many Requests (015d12c)"
     },
     {
       "pelicula": "PSICOSIS",
@@ -352,7 +352,7 @@
       "url": "https://peliculas.lavanguardia.com/imagenes/w500/1Mz8cz471FJvQWhOImZuZbwDRp2.jpg",
       "estado": "ok",
       "http": "200",
-      "tipo": "image/webp",
+      "tipo": "image/jpeg",
       "detalle": ""
     },
     {
@@ -385,7 +385,7 @@
       "estado": "bloqueado_o_antibot",
       "http": "429",
       "tipo": "",
-      "detalle": "Too many requests (f061ab2)"
+      "detalle": "Too Many Requests (015d12c)"
     },
     {
       "pelicula": "CHANTAJE EN BROADWAY",
@@ -430,6 +430,22 @@
     {
       "pelicula": "MULHOLLAND DRIVE",
       "url": "https://www.otraparte.org/wp-content/uploads/mulholland-drive-1.jpg",
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
+    },
+    {
+      "pelicula": "DOS HORAS PARA MATAR",
+      "url": "https://medias.unifrance.org/medias/241/9/133617/format_page/two-hours-to-kill.jpg",
+      "estado": "bloqueado_o_antibot",
+      "http": "403",
+      "tipo": "",
+      "detalle": "Forbidden"
+    },
+    {
+      "pelicula": "TRES MOMENTOS DE ANGUSTIA",
+      "url": "https://pics.filmaffinity.com/brelan_d_as-386034498-large.jpg",
       "estado": "ok",
       "http": "200",
       "tipo": "image/jpeg",
