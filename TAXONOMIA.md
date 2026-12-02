@@ -32,3 +32,41 @@ Vigente desde el 29 de noviembre de 2026. Aplicable a todas las futuras incorpor
 
 ## Control de calidad
 Al incorporar o actualizar películas, ejecutar `python scripts/verificar_catalogo.py`. No modificar el HTML para altas de películas: la página lee `peliculas.json` directamente de GitHub; para nuevas **categorías** sí hará falta adaptar la página de Blogger.
+
+
+## Descubre tu película: tramas y enfoques
+
+La interfaz presenta **ELIGE LA TRAMA** (11 opciones) y **ELIGE EL ENFOQUE** (6). Los `data-key`/valores internos de `crime` y `tone` **no se renombran**; los rótulos sí se han depurado.
+
+### Tramas (`crime`): rótulos y criterios
+- `asesino` — **Asesinos en serie**: criminales con asesinatos reiterados o patrón serial relevante, no cualquier homicidio.
+- `atraco` — **Atracos y robos**: golpe, robo o sus consecuencias como elemento central.
+- `familiar` — **Crimen familiar**: delito cometido contra cónyuge, pareja, expareja u otro familiar; la relación víctima-responsable es esencial. Ejemplos: *Crimen perfecto*, *Perdición*.
+- `corrupcion` — **Corrupción y chantaje**: abuso de poder, cohecho, extorsión, chantaje o manipulación institucional; no solo policía.
+- `conspiracion` — **Conspiraciones**: tramas secretas organizadas **de gran alcance** que involucran redes de poder, grupos clandestinos, instituciones, servicios de inteligencia u organizaciones influyentes. Ejemplos: *Conspiración* (1997), *Los tres días del cóndor*, *Chinatown*. Un engaño doméstico o un plan para robar no constituyen una gran conspiración.
+- `mafia` — **Mafia y crimen organizado**: el hampa, bandas y organizaciones criminales tienen peso relevante en el relato.
+- `venganza` — **Venganza**: deseo de revancha como motor narrativo relevante.
+- `desaparicion` — **Secuestros y desapariciones**: desaparición o rapto especialmente relevante para el conflicto.
+- `caza` — **Persecuciones y fugitivos**: huida, persecución y búsqueda de una persona centrales en el argumento.
+- `asesinato` — **Asesinato**: homicidio central aunque el espectador conozca al autor; no usar indiscriminadamente por homicidios incidentales.
+- `espionaje` — **Espionaje**: agentes y operaciones de información secreta/contraespionaje.
+
+Asignar hasta tres tramas solo si cada una está justificada; **cero tramas** está permitido cuando ninguna de las once representa la película con suficiente precisión (*Parásitos*, por ahora). Esa película sigue accesible por géneros y archivo.
+
+### Enfoques (`tone`)
+- `thriller` — **Tensión y acción**.
+- `investigacion` — **Investigación criminal**: incluye pesquisas de policías, detectives privados, periodistas y otros investigadores; no confundir con el género Policíaco, reservado a cuerpos oficiales.
+- `psicologico` — **Tensión psicológica**.
+- `humor` — **Humor negro**.
+- `erotico` — **Erotismo y suspense**.
+- `judicial` — **Juicios y tribunales**.
+
+Las etiquetas deben reflejar un tratamiento **dominante o claramente importante**. Dejar una sola etiqueta es mejor que asignar otras por completar.
+
+## Ficha de película y créditos
+
+Cada objeto JSON incluye **`screenplay`** (guionista/s del film) y **`actors`** (reparto destacado). Distinguir al guionista de adaptaciones de novelistas y autores del argumento: especificar el papel si se menciona a ambos. Preferir créditos oficiales, filmotecas, archivos cinematográficos, distribuidores y festivales. La ficha de Blogger presenta dirección, guion, reparto, sinopsis breve y etiquetas separadas en **Géneros**, **Trama** y **Enfoque**, además de JustWatch. No extender innecesariamente la sinopsis ni introducir spoilers.
+
+Como contraste de créditos históricos de títulos menos conocidos: [Dos horas para matar — Première](https://www.premiere.fr/film/deux-heures-a-tuer/), [Tres momentos de angustia — AlloCiné](https://www.allocine.fr/film/fichefilm-37182/casting/), [El extraño viaje — ICAA](https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/GetPdf?Pelicula=307550), [Atraco perfecto — Cinémathèque française](https://www.cinematheque.fr/expositions-virtuelles/kubrick/item.php?id=3&lang=en).
+
+**Control:** ejecutar `scripts/verificar_catalogo.py` tras cada alta o corrección para vigilar etiquetas permitidas, créditos y enlace JustWatch.
