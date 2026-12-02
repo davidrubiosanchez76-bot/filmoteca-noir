@@ -5,7 +5,7 @@
     "country": "USA",
     "year": 1972,
     "director": "F. Ford Coppola",
-    "actors": "Marlon Brando, Al Pacino",
+    "actors": "Marlon Brando, Al Pacino, James Caan, Robert Duvall, Diane Keaton",
     "poster": "https://kolorofon.departament.org/wp-content/uploads/2024/08/Plakaty-filmowe-klasyka-kina-Ojciec-chrzestny-1972-The-Godfather-Czarna-wersja-Plakat-wysokiej-jakosci-8K--scaled-scaled.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -20,7 +20,8 @@
     "synopsis": "En la Nueva York de los años cuarenta, un patriarca mafioso trata de proteger su imperio mientras su hijo menor se ve arrastrado hacia un mundo de lealtades, traiciones y violencia.",
     "watch": "https://www.justwatch.com/es/pelicula/el-padrino",
     "review": "",
-    "apunte": "La familia funciona como una empresa criminal: la lealtad, la herencia y el poder pesan tanto como las armas. Una tragedia de ambición y pertenencia."
+    "apunte": "La familia funciona como una empresa criminal: la lealtad, la herencia y el poder pesan tanto como las armas. Una tragedia de ambición y pertenencia.",
+    "screenplay": "Francis Ford Coppola, Mario Puzo"
   },
   {
     "id": 1,
@@ -44,7 +45,8 @@
     "synopsis": "Historias cruzadas de sicarios, un boxeador, una pareja de atracadores y la esposa de un gánster, narradas con humor negro y una cronología que juega con el espectador.",
     "watch": "https://www.justwatch.com/es/pelicula/pulp-fiction",
     "review": "https://balasyestrellas.blogspot.com/2024/05/tarantino-el-joven-patetico-y-criminal.html",
-    "apunte": "Su estructura fragmentada cruza delincuentes, accidentes y decisiones absurdas. El humor nace de tratar la violencia cotidiana con una desconcertante normalidad."
+    "apunte": "Su estructura fragmentada cruza delincuentes, accidentes y decisiones absurdas. El humor nace de tratar la violencia cotidiana con una desconcertante normalidad.",
+    "screenplay": "Quentin Tarantino"
   },
   {
     "id": 2,
@@ -52,7 +54,7 @@
     "country": "USA",
     "year": 2022,
     "director": "David Leitch",
-    "actors": "Brad Pitt, Joey King",
+    "actors": "Brad Pitt, Joey King, Aaron Taylor-Johnson, Brian Tyree Henry, Sandra Bullock",
     "poster": "https://upload.wikimedia.org/wikipedia/pt/thumb/0/08/Bullet_train_filme.jpg/250px-Bullet_train_filme.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -69,7 +71,8 @@
     "synopsis": "Un asesino a sueldo viaja en un tren bala japonés para cumplir una misión aparentemente sencilla. Pronto descubre que otros criminales persiguen objetivos incompatibles.",
     "watch": "https://www.justwatch.com/es/pelicula/bullet-train",
     "review": "",
-    "apunte": "Acción frenética, criminales de motivaciones cruzadas y humor negro en un espacio del que nadie puede escapar. El azar nunca juega limpio."
+    "apunte": "Acción frenética, criminales de motivaciones cruzadas y humor negro en un espacio del que nadie puede escapar. El azar nunca juega limpio.",
+    "screenplay": "Zak Olkewicz"
   },
   {
     "id": 3,
@@ -93,7 +96,8 @@
     "synopsis": "En una aislada gasolinera de Arizona, varios desconocidos quedan atrapados durante el robo de un banco. La espera se convierte en un juego de amenazas y decisiones desesperadas.",
     "watch": "https://www.justwatch.com/es/pelicula/the-last-stop-in-yuma-county",
     "review": "",
-    "apunte": "Un escenario cerrado y una espera interminable convierten cada gesto de los desconocidos en una amenaza. El suspense crece por acumulación."
+    "apunte": "Un escenario cerrado y una espera interminable convierten cada gesto de los desconocidos en una amenaza. El suspense crece por acumulación.",
+    "screenplay": "Francis Galluppi"
   },
   {
     "id": 4,
@@ -117,7 +121,8 @@
     "synopsis": "Un pequeño delincuente asciende hasta convertirse en jefe del crimen organizado de Chicago, mientras su ambición amenaza con destruirlo todo.",
     "watch": "https://www.justwatch.com/es/pelicula/hampa-dorada",
     "review": "",
-    "apunte": "Un retrato temprano del ascenso criminal, dominado por la ambición y el precio de la notoriedad. El poder se conquista deprisa y se conserva mal."
+    "apunte": "Un retrato temprano del ascenso criminal, dominado por la ambición y el precio de la notoriedad. El poder se conquista deprisa y se conserva mal.",
+    "screenplay": "Francis Edward Faragoh"
   },
   {
     "id": 5,
@@ -125,7 +130,7 @@
     "country": "USA",
     "year": 1931,
     "director": "William A. Wellman",
-    "actors": "James Cagney, Jean Harlow",
+    "actors": "James Cagney, Jean Harlow, Edward Woods, Joan Blondell",
     "poster": "https://www.filmsite.org/posters/publicenemy2.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -141,7 +146,8 @@
     "synopsis": "Dos jóvenes de los barrios bajos de Chicago se abren camino en el contrabando durante la Ley Seca. El éxito criminal acaba poniendo a prueba su amistad.",
     "watch": "https://www.justwatch.com/es/pelicula/el-enemigo-publico",
     "review": "",
-    "apunte": "El contrabando y la amistad atraviesan una historia de ascenso social por medios delictivos. La violencia termina contaminando todos los vínculos."
+    "apunte": "El contrabando y la amistad atraviesan una historia de ascenso social por medios delictivos. La violencia termina contaminando todos los vínculos.",
+    "screenplay": "Harvey F. Thew"
   },
   {
     "id": 6,
@@ -149,7 +155,7 @@
     "country": "Alemania",
     "year": 1931,
     "director": "Fritz Lang",
-    "actors": "Peter Lorre, Otto Wernicke",
+    "actors": "Peter Lorre, Otto Wernicke, Gustaf Gründgens",
     "poster": "https://static.fnac-static.com/multimedia/ES/images_produits/ES/ZoomPE/6/0/0/8421394539006/tsp20121213111210/M-el-vampiro-de-Dueldorf.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -166,7 +172,8 @@
     "synopsis": "La policía busca a un asesino de niñas en Berlín, mientras las propias organizaciones criminales organizan una cacería para terminar con el caos que provoca.",
     "watch": "https://www.justwatch.com/es/pelicula/m-el-vampiro-de-dusseldorf",
     "review": "",
-    "apunte": "El miedo colectivo enfrenta a la policía con los bajos fondos. La ciudad entera parece organizada alrededor de la búsqueda del culpable."
+    "apunte": "El miedo colectivo enfrenta a la policía con los bajos fondos. La ciudad entera parece organizada alrededor de la búsqueda del culpable.",
+    "screenplay": "Fritz Lang, Thea von Harbou"
   },
   {
     "id": 7,
@@ -174,7 +181,7 @@
     "country": "USA",
     "year": 1932,
     "director": "Howard Hawks",
-    "actors": "Paul Muni, Ann Dvorak",
+    "actors": "Paul Muni, Ann Dvorak, Karen Morley, George Raft",
     "poster": "https://pics.filmaffinity.com/scarface-577051853-large.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -190,7 +197,8 @@
     "synopsis": "Un gánster despiadado lucha por controlar el hampa de Chicago y descubre que la ambición y la paranoia pueden ser más mortíferas que sus rivales.",
     "watch": "https://www.justwatch.com/es/pelicula/scarface-el-terror-del-hampa",
     "review": "",
-    "apunte": "El poder mafioso se presenta como una carrera de violencia y paranoia. Uno de los antecedentes fundamentales del imaginario negro estadounidense."
+    "apunte": "El poder mafioso se presenta como una carrera de violencia y paranoia. Uno de los antecedentes fundamentales del imaginario negro estadounidense.",
+    "screenplay": "Ben Hecht"
   },
   {
     "id": 8,
@@ -198,7 +206,7 @@
     "country": "USA",
     "year": 1941,
     "director": "John Huston",
-    "actors": "Humphrey Bogart, Mary Astor, Peter Lorre",
+    "actors": "Humphrey Bogart, Mary Astor, Peter Lorre, Sydney Greenstreet, Elisha Cook Jr.",
     "poster": "https://es.web.img2.acsta.net/pictures/14/03/28/11/32/037353.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -214,7 +222,8 @@
     "synopsis": "Un detective privado de San Francisco recibe un encargo que desemboca en asesinatos, dobles juegos y la búsqueda de una misteriosa estatuilla.",
     "watch": "https://www.justwatch.com/es/pelicula/el-halcon-maltes",
     "review": "",
-    "apunte": "Sam Spade se mueve entre testimonios interesados, traiciones y codicia. La información vale tanto como el objeto que todos persiguen."
+    "apunte": "Sam Spade se mueve entre testimonios interesados, traiciones y codicia. La información vale tanto como el objeto que todos persiguen.",
+    "screenplay": "John Huston"
   },
   {
     "id": 9,
@@ -239,7 +248,8 @@
     "synopsis": "Un agente de seguros y una mujer casada planean asesinar al marido de ella para cobrar una póliza. Una intriga de deseo y codicia donde casi nada sale según lo previsto.",
     "watch": "https://www.justwatch.com/es/pelicula/perdicion",
     "review": "",
-    "apunte": "Un crimen calculado hasta el último detalle se convierte en una trampa moral. El deseo y el dinero resultan compañeros especialmente peligrosos."
+    "apunte": "Un crimen calculado hasta el último detalle se convierte en una trampa moral. El deseo y el dinero resultan compañeros especialmente peligrosos.",
+    "screenplay": "Billy Wilder, Raymond Chandler"
   },
   {
     "id": 10,
@@ -247,7 +257,7 @@
     "country": "USA",
     "year": 1948,
     "director": "Jules Dassin",
-    "actors": "Barry Fitzgerald, Dorothy Hart, Howard Duff",
+    "actors": "Barry Fitzgerald, Dorothy Hart, Howard Duff, Don Taylor",
     "poster": "https://pics.filmaffinity.com/the_naked_city-240408651-mmed.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -263,7 +273,8 @@
     "synopsis": "Dos detectives investigan el asesinato de una joven en las calles de Nueva York. El trabajo policial convierte la propia ciudad en protagonista.",
     "watch": "https://www.justwatch.com/es/pelicula/la-ciudad-desnuda",
     "review": "",
-    "apunte": "El procedimiento policial y los escenarios reales de Nueva York dan a la pesquisa una dimensión casi documental. La ciudad es otro personaje."
+    "apunte": "El procedimiento policial y los escenarios reales de Nueva York dan a la pesquisa una dimensión casi documental. La ciudad es otro personaje.",
+    "screenplay": "Albert Maltz (argumento de Malvin Wald)"
   },
   {
     "id": 11,
@@ -271,7 +282,7 @@
     "country": "USA",
     "year": 1950,
     "director": "Nicholas Ray",
-    "actors": "Humphrey Bogart, G. Grahame",
+    "actors": "Humphrey Bogart, Gloria Grahame, Frank Lovejoy",
     "poster": "https://elgabinetedeldoctormabuse.com/wp-content/uploads/2013/09/un-lugar-solitario.jpg?w=640",
     "posterAlternativo": "",
     "crime": [
@@ -286,7 +297,8 @@
     "synopsis": "Un guionista de Hollywood, temperamental y sospechoso de asesinato, inicia una relación amorosa que se va ensombreciendo por los celos y la desconfianza.",
     "watch": "https://www.justwatch.com/es/pelicula/en-un-lugar-solitario",
     "review": "",
-    "apunte": "La sospecha criminal intoxica una relación íntima. El noir aparece aquí menos en la acción que en la fragilidad de la confianza."
+    "apunte": "La sospecha criminal intoxica una relación íntima. El noir aparece aquí menos en la acción que en la fragilidad de la confianza.",
+    "screenplay": "Andrew Solt, Edmund H. North"
   },
   {
     "id": 12,
@@ -294,7 +306,7 @@
     "country": "USA",
     "year": 1950,
     "director": "John Huston",
-    "actors": "Sterling Hayden, Louis Calhern, Jean Hagen, Marilyn Monroe",
+    "actors": "Sterling Hayden, Louis Calhern, Jean Hagen, Sam Jaffe, Marilyn Monroe",
     "poster": "https://pics.filmaffinity.com/the_asphalt_jungle-967610208-large.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -310,7 +322,8 @@
     "synopsis": "Una banda prepara el atraco a una joyería con precisión milimétrica, pero los intereses enfrentados y los errores humanos amenazan con arruinar el golpe.",
     "watch": "https://www.justwatch.com/es/pelicula/la-jungla-de-asfalto",
     "review": "",
-    "apunte": "El gran atractivo está en los preparativos del golpe y en las debilidades de quienes participan. La precisión del plan contrasta con la imprevisibilidad humana."
+    "apunte": "El gran atractivo está en los preparativos del golpe y en las debilidades de quienes participan. La precisión del plan contrasta con la imprevisibilidad humana.",
+    "screenplay": "Ben Maddow, John Huston"
   },
   {
     "id": 13,
@@ -333,7 +346,8 @@
     "synopsis": "Un profesor universitario y una mujer de clase acomodada atropellan a un ciclista y huyen. La culpa y el miedo a ser descubiertos revelan la hipocresía de su entorno.",
     "watch": "https://www.justwatch.com/es/pelicula/death-of-a-cyclist",
     "review": "",
-    "apunte": "La culpa individual se cruza con la hipocresía de una sociedad desigual. El chantaje y el miedo revelan el verdadero rostro de los personajes."
+    "apunte": "La culpa individual se cruza con la hipocresía de una sociedad desigual. El chantaje y el miedo revelan el verdadero rostro de los personajes.",
+    "screenplay": "Juan Antonio Bardem"
   },
   {
     "id": 14,
@@ -341,7 +355,7 @@
     "country": "USA",
     "year": 1956,
     "director": "Stanley Kubrick",
-    "actors": "Sterling Hayden, Coleen Gray, Vince Edwards",
+    "actors": "Sterling Hayden, Coleen Gray, Vince Edwards, Marie Windsor, Elisha Cook Jr.",
     "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhtJM8Xj1BxiwsGSgma49pg1n-3aJmK8HmVQ&s",
     "posterAlternativo": "",
     "crime": [
@@ -357,7 +371,8 @@
     "synopsis": "Un delincuente organiza el atraco a un hipódromo. El plan parece perfecto, pero las debilidades de sus colaboradores ponen en peligro toda la operación.",
     "watch": "https://www.justwatch.com/es/pelicula/atraco-perfecto",
     "review": "",
-    "apunte": "Un atraco contado desde perspectivas y tiempos distintos. La construcción del plan y sus grietas importan tanto como el propio botín."
+    "apunte": "Un atraco contado desde perspectivas y tiempos distintos. La construcción del plan y sus grietas importan tanto como el propio botín.",
+    "screenplay": "Stanley Kubrick (diálogos de Jim Thompson)"
   },
   {
     "id": 15,
@@ -365,7 +380,7 @@
     "country": "USA",
     "year": 1955,
     "director": "Charles Laughton",
-    "actors": "Robert Mitchum, Evelyn Varden, Shelley Winters",
+    "actors": "Robert Mitchum, Shelley Winters, Lillian Gish, Billy Chapin, Evelyn Varden",
     "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQoKus50TVlBlSFlo_3bwB-0oNL35PsZH4bg&s",
     "posterAlternativo": "",
     "crime": [
@@ -383,7 +398,8 @@
     "synopsis": "Un predicador fanático persigue a dos niños para apoderarse del dinero que ocultó su padre. Una pesadilla de inocencia amenazada y maldad disfrazada de virtud.",
     "watch": "https://www.justwatch.com/es/pelicula/la-noche-del-cazador",
     "review": "",
-    "apunte": "Su imaginería de cuento oscuro transforma una persecución en pesadilla. La inocencia infantil se enfrenta a una amenaza con apariencia respetable."
+    "apunte": "Su imaginería de cuento oscuro transforma una persecución en pesadilla. La inocencia infantil se enfrenta a una amenaza con apariencia respetable.",
+    "screenplay": "James Agee"
   },
   {
     "id": 16,
@@ -391,7 +407,7 @@
     "country": "USA",
     "year": 1958,
     "director": "Orson Welles",
-    "actors": "Charlton Heston, O. Welles, Janet Leigh, Marlene Dietrich",
+    "actors": "Charlton Heston, Orson Welles, Janet Leigh, Marlene Dietrich, Akim Tamiroff",
     "poster": "https://upload.wikimedia.org/wikipedia/commons/0/09/Touch_of_Evil_%281958_poster%29.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -407,7 +423,8 @@
     "synopsis": "Un investigador mexicano se enfrenta a un capitán de policía estadounidense corrupto durante una pesquisa marcada por la violencia y la manipulación de las pruebas.",
     "watch": "https://www.justwatch.com/es/pelicula/sed-de-mal",
     "review": "",
-    "apunte": "La investigación enfrenta dos concepciones de la justicia y del poder policial. La corrupción no es un detalle del caso: es su núcleo."
+    "apunte": "La investigación enfrenta dos concepciones de la justicia y del poder policial. La corrupción no es un detalle del caso: es su núcleo.",
+    "screenplay": "Orson Welles"
   },
   {
     "id": 17,
@@ -431,7 +448,8 @@
     "synopsis": "Una joven huye tras robar dinero y se refugia en un motel aislado, donde conoce a un tímido encargado y a una presencia inquietante.",
     "watch": "https://www.justwatch.com/es/pelicula/psicosis",
     "review": "",
-    "apunte": "La tensión procede de lo que se oculta tras la normalidad del motel. Hitchcock hace del espacio cotidiano un lugar de incertidumbre radical."
+    "apunte": "La tensión procede de lo que se oculta tras la normalidad del motel. Hitchcock hace del espacio cotidiano un lugar de incertidumbre radical.",
+    "screenplay": "Joseph Stefano"
   },
   {
     "id": 18,
@@ -439,7 +457,7 @@
     "country": "USA",
     "year": 1967,
     "director": "John Boorman",
-    "actors": "Lee Marvin, Angie Dickinson",
+    "actors": "Lee Marvin, Angie Dickinson, Keenan Wynn, Carroll O'Connor",
     "poster": "https://es.web.img3.acsta.net/pictures/210/610/21061084_20131126155146818.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -456,7 +474,8 @@
     "synopsis": "Un hombre dado por muerto vuelve para recuperar el dinero que le arrebataron sus antiguos socios. Su implacable venganza recorre los bajos fondos de Los Ángeles.",
     "watch": "https://www.justwatch.com/es/pelicula/a-quemarropa",
     "review": "",
-    "apunte": "Una venganza reducida a movimientos secos, silencios y geometrías urbanas. La estilización visual refuerza el carácter implacable del protagonista."
+    "apunte": "Una venganza reducida a movimientos secos, silencios y geometrías urbanas. La estilización visual refuerza el carácter implacable del protagonista.",
+    "screenplay": "Alexander Jacobs, David Newhouse, Rafe Newhouse"
   },
   {
     "id": 19,
@@ -464,7 +483,7 @@
     "country": "Francia",
     "year": 1967,
     "director": "Jean-Pierre Melville",
-    "actors": "Alain Delon, Nathalie Delon, François Perier",
+    "actors": "Alain Delon, Nathalie Delon, François Périer, Cathy Rosier",
     "poster": "https://m.media-amazon.com/images/S/pv-target-images/c2c00f97df9c678a15205f05b2030ee77eb2b953ad4e30601ef8bef55cb3b89d.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -479,7 +498,8 @@
     "synopsis": "Un asesino a sueldo metódico y solitario acepta encargos sin hacer preguntas. Cuando una operación se complica, su estricta disciplina se convierte en su única defensa.",
     "watch": "https://www.justwatch.com/es/pelicula/el-silencio-de-un-hombre-el-samurai",
     "review": "",
-    "apunte": "Un asesino profesional regido por un código personal atraviesa un mundo de apariencias y traiciones. La contención es parte de su amenaza."
+    "apunte": "Un asesino profesional regido por un código personal atraviesa un mundo de apariencias y traiciones. La contención es parte de su amenaza.",
+    "screenplay": "Jean-Pierre Melville, Georges Pellegrin"
   },
   {
     "id": 20,
@@ -487,7 +507,7 @@
     "country": "USA",
     "year": 1968,
     "director": "Peter Yates",
-    "actors": "Steve McQueen, Jacqueline Bisset",
+    "actors": "Steve McQueen, Jacqueline Bisset, Robert Vaughn, Robert Duvall",
     "poster": "https://pics.filmaffinity.com/Bullitt-157088363-large.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -504,7 +524,8 @@
     "synopsis": "Un policía de San Francisco investiga el asesinato de un testigo protegido mientras trata de descubrir quién mueve los hilos del crimen.",
     "watch": "https://www.justwatch.com/es/pelicula/bullitt",
     "review": "",
-    "apunte": "La búsqueda de la verdad choca con intereses que prefieren mantenerla oculta. La ciudad y su persecución automovilística imprimen carácter a la historia."
+    "apunte": "La búsqueda de la verdad choca con intereses que prefieren mantenerla oculta. La ciudad y su persecución automovilística imprimen carácter a la historia.",
+    "screenplay": "Alan R. Trustman, Harry Kleiner"
   },
   {
     "id": 21,
@@ -512,7 +533,7 @@
     "country": "USA",
     "year": 1968,
     "director": "Don Siegel",
-    "actors": "Clint Eastwood",
+    "actors": "Clint Eastwood, Lee J. Cobb, Susan Clark",
     "poster": "https://decine21.com/img/upload/obras/la-jungla-humana-3967/la-jungla-humana-3967-c.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -528,7 +549,8 @@
     "synopsis": "Un ayudante del sheriff de Arizona viaja a Nueva York para extraditar a un detenido que acaba escapándose. Sus métodos chocan con los de la policía neoyorquina.",
     "watch": "https://www.justwatch.com/es/pelicula/la-jungla-humana",
     "review": "",
-    "apunte": "Un agente de métodos poco ortodoxos persigue a un fugitivo en territorio ajeno. El choque entre procedimientos policiales mueve el conflicto."
+    "apunte": "Un agente de métodos poco ortodoxos persigue a un fugitivo en territorio ajeno. El choque entre procedimientos policiales mueve el conflicto.",
+    "screenplay": "Herman Miller, Dean Riesner, Howard Rodman"
   },
   {
     "id": 22,
@@ -536,7 +558,7 @@
     "country": "Italia",
     "year": 1970,
     "director": "Elio Petri",
-    "actors": "Gian Maria Volonté",
+    "actors": "Gian Maria Volonté, Florinda Bolkan, Gianni Santuccio",
     "poster": "https://m.media-amazon.com/images/M/MV5BZjhjMGJhZmMtZDcyNi00YjE0LWJkNmQtMTAzZTAxNmQ1N2U5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -554,7 +576,8 @@
     "synopsis": "Un alto funcionario policial comete un asesinato convencido de que su posición lo hace intocable. Después deja pistas deliberadas para demostrar su impunidad.",
     "watch": "https://www.justwatch.com/es/pelicula/investigacion-sobre-un-ciudadano-libre-de-toda-sospecha",
     "review": "",
-    "apunte": "Una sátira despiadada sobre los privilegios de la autoridad. El crimen sirve para demostrar cómo el poder puede deformar la investigación."
+    "apunte": "Una sátira despiadada sobre los privilegios de la autoridad. El crimen sirve para demostrar cómo el poder puede deformar la investigación.",
+    "screenplay": "Elio Petri, Ugo Pirro"
   },
   {
     "id": 23,
@@ -562,7 +585,7 @@
     "country": "USA",
     "year": 1966,
     "director": "Arthur Penn",
-    "actors": "Marlon Brando, Robert Redford, Jane Fonda",
+    "actors": "Marlon Brando, Robert Redford, Jane Fonda, Angie Dickinson, Robert Duvall",
     "poster": "https://es.web.img3.acsta.net/pictures/14/02/06/13/23/203756.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -578,7 +601,8 @@
     "synopsis": "Un fugitivo encuentra refugio en una pequeña localidad sureña y provoca la histeria colectiva. El sheriff intenta impedir que una turba haga justicia por su mano.",
     "watch": "https://www.justwatch.com/es/pelicula/la-jauria-humana",
     "review": "",
-    "apunte": "La presión de un pueblo convierte la persecución de un fugitivo en una radiografía de la violencia colectiva. El peligro no proviene de una sola persona."
+    "apunte": "La presión de un pueblo convierte la persecución de un fugitivo en una radiografía de la violencia colectiva. El peligro no proviene de una sola persona.",
+    "screenplay": "Lillian Hellman"
   },
   {
     "id": 24,
@@ -586,7 +610,7 @@
     "country": "USA",
     "year": 1971,
     "director": "Don Siegel",
-    "actors": "Clint Eastwood",
+    "actors": "Clint Eastwood, Andrew Robinson, Harry Guardino, Reni Santoni",
     "poster": "https://es.web.img2.acsta.net/pictures/210/589/21058908_20131119111719452.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -603,7 +627,8 @@
     "synopsis": "Un inspector de San Francisco persigue a un asesino que amenaza a la ciudad. Sus métodos expeditivos chocan con las reglas de la investigación policial.",
     "watch": "https://www.justwatch.com/es/pelicula/harry-el-sucio",
     "review": "",
-    "apunte": "La caza de un asesino enfrenta urgencia policial y límites legales. El personaje de Eastwood encarna esa tensión sin resolverla."
+    "apunte": "La caza de un asesino enfrenta urgencia policial y límites legales. El personaje de Eastwood encarna esa tensión sin resolverla.",
+    "screenplay": "Harry Julian Fink, R. M. Fink, Dean Riesner"
   },
   {
     "id": 25,
@@ -611,7 +636,7 @@
     "country": "USA",
     "year": 1971,
     "director": "William Friedkin",
-    "actors": "Gene Hackman, Roy Scheider",
+    "actors": "Gene Hackman, Roy Scheider, Fernando Rey, Tony Lo Bianco",
     "poster": "https://lumiere-a.akamaihd.net/v1/images/frnchconnection_d4fbbbda.jpeg?region=0%2C0%2C584%2C876",
     "posterAlternativo": "",
     "crime": [
@@ -629,7 +654,8 @@
     "synopsis": "Dos detectives neoyorquinos investigan una red internacional de tráfico de heroína. La persecución se convierte en una obsesión peligrosa.",
     "watch": "https://www.justwatch.com/es/pelicula/the-french-connection-contra-el-imperio-de-la-droga",
     "review": "",
-    "apunte": "La vigilancia y la persecución de una red de narcotráfico dominan el relato. El realismo urbano sustituye cualquier idealización del trabajo policial."
+    "apunte": "La vigilancia y la persecución de una red de narcotráfico dominan el relato. El realismo urbano sustituye cualquier idealización del trabajo policial.",
+    "screenplay": "Ernest Tidyman"
   },
   {
     "id": 26,
@@ -637,7 +663,7 @@
     "country": "USA",
     "year": 1973,
     "director": "Sidney Lumet",
-    "actors": "Al Pacino",
+    "actors": "Al Pacino, John Randolph, Jack Kehoe",
     "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgb__5bADThOVoeuEzInAiD0rAALa__oUbPg&s",
     "posterAlternativo": "",
     "crime": [
@@ -652,7 +678,8 @@
     "synopsis": "Un policía de Nueva York se niega a aceptar los sobornos habituales de sus compañeros y denuncia la corrupción, enfrentándose al aislamiento y las amenazas.",
     "watch": "https://www.justwatch.com/es/pelicula/serpico",
     "review": "",
-    "apunte": "Denunciar un sistema corrupto tiene un coste personal. La amenaza nace tanto de los compañeros del protagonista como del aislamiento al que se enfrenta."
+    "apunte": "Denunciar un sistema corrupto tiene un coste personal. La amenaza nace tanto de los compañeros del protagonista como del aislamiento al que se enfrenta.",
+    "screenplay": "Waldo Salt, Norman Wexler"
   },
   {
     "id": 27,
@@ -660,7 +687,7 @@
     "country": "USA",
     "year": 1974,
     "director": "Roman Polanski",
-    "actors": "Jack Nicholson, Faye Dunaway",
+    "actors": "Jack Nicholson, Faye Dunaway, John Huston, Perry Lopez",
     "poster": "https://m.media-amazon.com/images/I/91IuEDS4sWL._AC_UF894,1000_QL80_.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -677,7 +704,8 @@
     "synopsis": "Un detective privado investiga un supuesto adulterio en el Los Ángeles de los años treinta. El encargo descubre una red de corrupción, intereses económicos y secretos familiares.",
     "watch": "https://www.justwatch.com/es/pelicula/chinatown",
     "review": "",
-    "apunte": "Una pesquisa aparentemente privada descubre un engranaje de poder mucho mayor. La corrupción se infiltra en el propio paisaje de Los Ángeles."
+    "apunte": "Una pesquisa aparentemente privada descubre un engranaje de poder mucho mayor. La corrupción se infiltra en el propio paisaje de Los Ángeles.",
+    "screenplay": "Robert Towne"
   },
   {
     "id": 28,
@@ -685,7 +713,7 @@
     "country": "USA",
     "year": 1981,
     "director": "Lawrence Kasdan",
-    "actors": "William Hurt, Kathleen Turner",
+    "actors": "William Hurt, Kathleen Turner, Richard Crenna, Ted Danson",
     "poster": "https://es.static.webuy.com/product_images/DVD/DVD%20Peliculas/8436558190429_l.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -704,7 +732,8 @@
     "synopsis": "Un abogado inicia un romance con la esposa de un empresario rico durante una ola de calor. La pasión da paso a una conspiración para cometer un asesinato.",
     "watch": "https://www.justwatch.com/es/pelicula/fuego-en-el-cuerpo",
     "review": "",
-    "apunte": "El deseo, el calor y el cálculo criminal actualizan la tradición de la femme fatale. Nadie domina por completo la intriga que pretende dirigir."
+    "apunte": "El deseo, el calor y el cálculo criminal actualizan la tradición de la femme fatale. Nadie domina por completo la intriga que pretende dirigir.",
+    "screenplay": "Lawrence Kasdan"
   },
   {
     "id": 29,
@@ -712,7 +741,7 @@
     "country": "USA",
     "year": 1982,
     "director": "Ridley Scott",
-    "actors": "Harrison Ford, Rutger Hauer, Daryl Hannah",
+    "actors": "Harrison Ford, Rutger Hauer, Sean Young, Daryl Hannah, Edward James Olmos",
     "poster": "https://play-lh.googleusercontent.com/vsfxZO2Kea5mYvyCrwb_9_1yjGtNK76FaZiYjSGDkF3wV3sCP-We98sFOHNajqov6h-AlizNC0vKzBAy5BKp",
     "posterAlternativo": "",
     "crime": [
@@ -727,7 +756,8 @@
     "synopsis": "Un expolicía trabaja como cazador de replicantes en un Los Ángeles futurista. La investigación desdibuja la frontera entre humanidad, identidad y memoria.",
     "watch": "https://www.justwatch.com/es/pelicula/blade-runner",
     "review": "",
-    "apunte": "La caza de replicantes abre preguntas sobre identidad y humanidad. La ciudad futurista utiliza las sombras y la melancolía del cine negro."
+    "apunte": "La caza de replicantes abre preguntas sobre identidad y humanidad. La ciudad futurista utiliza las sombras y la melancolía del cine negro.",
+    "screenplay": "Hampton Fancher, David Peoples"
   },
   {
     "id": 30,
@@ -735,7 +765,7 @@
     "country": "USA",
     "year": 1984,
     "director": "Hermanos Coen",
-    "actors": "John Getz, Frances McDormand",
+    "actors": "John Getz, Frances McDormand, Dan Hedaya, M. Emmet Walsh",
     "poster": "https://images.justwatch.com/poster/316184068/s166/sangre-facil.avif",
     "posterAlternativo": "",
     "crime": [
@@ -753,7 +783,8 @@
     "synopsis": "Un propietario de bar sospecha que su esposa le engaña y contrata a un detective privado. La cadena de engaños y decisiones equivocadas acaba teñida de sangre.",
     "watch": "https://www.justwatch.com/es/pelicula/sangre-facil",
     "review": "",
-    "apunte": "Los malentendidos hacen que cada decisión empeore la anterior. La violencia convive con una ironía cruel y un ambiente cada vez más opresivo."
+    "apunte": "Los malentendidos hacen que cada decisión empeore la anterior. La violencia convive con una ironía cruel y un ambiente cada vez más opresivo.",
+    "screenplay": "Joel Coen, Ethan Coen"
   },
   {
     "id": 31,
@@ -761,7 +792,7 @@
     "country": "USA",
     "year": 1987,
     "director": "Adrian Lyne",
-    "actors": "Michael Douglas, Glenn Close",
+    "actors": "Michael Douglas, Glenn Close, Anne Archer",
     "poster": "https://es.web.img3.acsta.net/medias/nmedia/18/79/25/14/20531352.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -777,7 +808,8 @@
     "synopsis": "Una mujer intenta poner fin a una relación extramatrimonial, pero su amante se niega a aceptar la ruptura y comienza a acosar a su familia.",
     "watch": "https://www.justwatch.com/es/pelicula/atraccion-fatal",
     "review": "",
-    "apunte": "Una relación extramatrimonial se transforma en una amenaza persistente. El suspense se construye a partir de la invasión de la intimidad."
+    "apunte": "Una relación extramatrimonial se transforma en una amenaza persistente. El suspense se construye a partir de la invasión de la intimidad.",
+    "screenplay": "James Dearden"
   },
   {
     "id": 32,
@@ -785,7 +817,7 @@
     "country": "USA",
     "year": 1988,
     "director": "John McTiernan",
-    "actors": "Bruce Willis, Alan Rickman",
+    "actors": "Bruce Willis, Alan Rickman, Bonnie Bedelia, Reginald VelJohnson",
     "poster": "https://pics.filmaffinity.com/Jungla_de_cristal-951170652-large.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -800,7 +832,8 @@
     "synopsis": "Un policía fuera de servicio visita a su esposa en un rascacielos de Los Ángeles cuando un grupo armado toma el edificio y retiene a los asistentes.",
     "watch": "https://www.justwatch.com/es/pelicula/jungla-de-cristal",
     "review": "",
-    "apunte": "Un policía aislado frente a delincuentes armados convierte un espacio cerrado en un tablero de supervivencia. La acción depende de cada decisión."
+    "apunte": "Un policía aislado frente a delincuentes armados convierte un espacio cerrado en un tablero de supervivencia. La acción depende de cada decisión.",
+    "screenplay": "Jeb Stuart, Steven E. de Souza"
   },
   {
     "id": 33,
@@ -808,7 +841,7 @@
     "country": "USA",
     "year": 1991,
     "director": "Jonathan Demme",
-    "actors": "Jodie Foster, Anthony Hopkins",
+    "actors": "Jodie Foster, Anthony Hopkins, Scott Glenn, Ted Levine",
     "poster": "https://es.web.img3.acsta.net/medias/nmedia/18/74/29/15/19757760.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -826,7 +859,8 @@
     "synopsis": "Una joven agente del FBI recurre a un psiquiatra y asesino encarcelado para intentar detener a otro criminal que secuestra y mata mujeres.",
     "watch": "https://www.justwatch.com/es/pelicula/el-silencio-de-los-corderos",
     "review": "",
-    "apunte": "La investigación del FBI se cruza con un duelo psicológico inquietante. El interés está tanto en las pistas como en las relaciones de poder."
+    "apunte": "La investigación del FBI se cruza con un duelo psicológico inquietante. El interés está tanto en las pistas como en las relaciones de poder.",
+    "screenplay": "Ted Tally"
   },
   {
     "id": 34,
@@ -834,7 +868,7 @@
     "country": "USA",
     "year": 1996,
     "director": "Hermanos Coen",
-    "actors": "Frances McDormand",
+    "actors": "Frances McDormand, William H. Macy, Steve Buscemi, Peter Stormare",
     "poster": "https://es.web.img3.acsta.net/medias/nmedia/18/67/73/60/20141531.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -853,7 +887,8 @@
     "synopsis": "Un vendedor de coches desesperado organiza el secuestro de su esposa para cobrar un rescate. La intervención de unos criminales torpes desencadena una espiral de violencia.",
     "watch": "https://www.justwatch.com/es/pelicula/fargo",
     "review": "",
-    "apunte": "Un secuestro organizado desde dentro de una familia deriva hacia el desastre. La mirada irónica de los Coen contrasta con la crudeza de los hechos."
+    "apunte": "Un secuestro organizado desde dentro de una familia deriva hacia el desastre. La mirada irónica de los Coen contrasta con la crudeza de los hechos.",
+    "screenplay": "Joel Coen, Ethan Coen"
   },
   {
     "id": 35,
@@ -861,7 +896,7 @@
     "country": "USA",
     "year": 1995,
     "director": "David Fincher",
-    "actors": "Brad Pitt, Morgan Freeman",
+    "actors": "Brad Pitt, Morgan Freeman, Gwyneth Paltrow, Kevin Spacey",
     "poster": "https://m.media-amazon.com/images/I/71ShGTVJy4L._AC_UF894,1000_QL80_.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -878,7 +913,8 @@
     "synopsis": "Dos detectives investigan una serie de asesinatos inspirados en los siete pecados capitales. Cada nueva escena del crimen les aproxima a un desenlace devastador.",
     "watch": "https://www.justwatch.com/es/pelicula/seven",
     "review": "",
-    "apunte": "Una investigación metódica contra un criminal que convierte los delitos en mensajes. La atmósfera de deterioro urbano acompaña al suspense."
+    "apunte": "Una investigación metódica contra un criminal que convierte los delitos en mensajes. La atmósfera de deterioro urbano acompaña al suspense.",
+    "screenplay": "Andrew Kevin Walker"
   },
   {
     "id": 36,
@@ -886,7 +922,7 @@
     "country": "USA",
     "year": 1997,
     "director": "Curtis Hanson",
-    "actors": "Russell Crowe, Guy Pearce",
+    "actors": "Russell Crowe, Guy Pearce, Kim Basinger, Kevin Spacey, Danny DeVito",
     "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJAhTjNvyBVv6eznwxaQI6Vp075Y8Iwl5AyA&s",
     "posterAlternativo": "",
     "crime": [
@@ -904,7 +940,8 @@
     "synopsis": "Tres policías de Los Ángeles investigan un crimen que destapa corrupción, escándalos y negocios turbios bajo el brillo del Hollywood de los cincuenta.",
     "watch": "https://www.justwatch.com/es/pelicula/l-a-confidential",
     "review": "",
-    "apunte": "El brillo del Hollywood de época oculta un sistema de violencia y corrupción. Su investigación coral combina apariencia clásica y conflicto policial."
+    "apunte": "El brillo del Hollywood de época oculta un sistema de violencia y corrupción. Su investigación coral combina apariencia clásica y conflicto policial.",
+    "screenplay": "Brian Helgeland, Curtis Hanson"
   },
   {
     "id": 37,
@@ -912,7 +949,7 @@
     "country": "USA",
     "year": 2007,
     "director": "Hermanos Coen",
-    "actors": "Javier Bardem, Tommy Lee Jones",
+    "actors": "Javier Bardem, Tommy Lee Jones, Josh Brolin, Kelly Macdonald, Woody Harrelson",
     "poster": "https://pics.filmaffinity.com/No_es_paais_para_viejos-847964252-large.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -928,7 +965,8 @@
     "synopsis": "Un cazador encuentra el botín de una operación de narcotráfico fallida y desata la persecución de un asesino implacable en la frontera de Texas.",
     "watch": "https://www.justwatch.com/es/pelicula/no-es-pais-para-viejos",
     "review": "",
-    "apunte": "Una suma de decisiones azarosas desencadena una persecución imparable. La amenaza adquiere la forma de un destino del que cuesta apartarse."
+    "apunte": "Una suma de decisiones azarosas desencadena una persecución imparable. La amenaza adquiere la forma de un destino del que cuesta apartarse.",
+    "screenplay": "Joel Coen, Ethan Coen"
   },
   {
     "id": 38,
@@ -936,7 +974,7 @@
     "country": "Corea del Sur",
     "year": 2019,
     "director": "Bong Joon-ho",
-    "actors": "Song Kang-ho, Lee Sun-kyun",
+    "actors": "Song Kang-ho, Lee Sun-kyun, Choi Woo-shik, Park So-dam, Jang Hye-jin",
     "poster": "https://www.cinemamalda.com/wp-content/uploads/PARASITOS.jpg",
     "posterAlternativo": "",
     "crime": [],
@@ -950,7 +988,8 @@
     "synopsis": "Una familia pobre consigue infiltrarse poco a poco en el hogar de una familia adinerada. El plan para mejorar su situación se convierte en una sátira social oscura.",
     "watch": "https://www.justwatch.com/es/pelicula/parasitos",
     "review": "",
-    "apunte": "Una sátira de la desigualdad que recurre al engaño, la incomodidad y un humor cada vez más sombrío. No necesita una gran conspiración para resultar criminal."
+    "apunte": "Una sátira de la desigualdad que recurre al engaño, la incomodidad y un humor cada vez más sombrío. No necesita una gran conspiración para resultar criminal.",
+    "screenplay": "Bong Joon-ho, Han Jin-won"
   },
   {
     "id": 39,
@@ -958,7 +997,7 @@
     "country": "USA",
     "year": 2022,
     "director": "Matt Reeves",
-    "actors": "Robert Pattinson, Zoë Kravitz",
+    "actors": "Robert Pattinson, Zoë Kravitz, Paul Dano, Jeffrey Wright, Colin Farrell",
     "poster": "https://static.posters.cz/image/350/posters/the-batman-2022-i124463.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -976,7 +1015,8 @@
     "synopsis": "En Gotham, un vigilante enmascarado investiga los crímenes de un asesino que deja acertijos y mensajes contra las élites de la ciudad.",
     "watch": "https://www.justwatch.com/es/pelicula/the-batman",
     "review": "",
-    "apunte": "El investigador enmascarado sigue pistas mientras Gotham exhibe sus fracturas morales. El relato combina pesquisa detectivesca y amenaza serial."
+    "apunte": "El investigador enmascarado sigue pistas mientras Gotham exhibe sus fracturas morales. El relato combina pesquisa detectivesca y amenaza serial.",
+    "screenplay": "Matt Reeves, Peter Craig"
   },
   {
     "id": 40,
@@ -984,7 +1024,7 @@
     "country": "USA",
     "year": 2002,
     "director": "Sam Mendes",
-    "actors": "Tom Hanks, Paul Newman, Jude Law",
+    "actors": "Tom Hanks, Paul Newman, Jude Law, Daniel Craig, Tyler Hoechlin",
     "poster": "https://play-lh.googleusercontent.com/S-xLRAoTyG3prx4jvxyMqzND5SOtnYHgTENP0aJGmCdOopEcdWpchL8--NV7JdhKFbVrjA",
     "posterAlternativo": "",
     "crime": [
@@ -1000,7 +1040,8 @@
     "synopsis": "Un sicario que trabaja para la mafia durante la Gran Depresión huye con su hijo después de que una traición convierta a su propia organización en enemiga.",
     "watch": "https://www.justwatch.com/es/pelicula/camino-a-la-perdicion",
     "review": "",
-    "apunte": "Las lealtades del crimen organizado chocan con los vínculos familiares. La huida convierte una historia mafiosa en una tragedia íntima."
+    "apunte": "Las lealtades del crimen organizado chocan con los vínculos familiares. La huida convierte una historia mafiosa en una tragedia íntima.",
+    "screenplay": "David Self"
   },
   {
     "id": 41,
@@ -1008,7 +1049,7 @@
     "country": "USA",
     "year": 1992,
     "director": "Quentin Tarantino",
-    "actors": "Harvey Keitel, Tim Roth, Michael Madsen",
+    "actors": "Harvey Keitel, Tim Roth, Michael Madsen, Steve Buscemi, Chris Penn",
     "poster": "https://m.media-amazon.com/images/M/MV5BMzFhYjU2MGQtN2VlZi00OGJmLTg4ZGYtOWY5MWQ4NjFhNzljXkEyXkFqcGc@._V1_.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -1025,7 +1066,8 @@
     "synopsis": "Un atraco a una joyería termina en desastre. Los supervivientes sospechan que hay un infiltrado y se enfrentan entre sí en un almacén.",
     "watch": "https://www.justwatch.com/es/pelicula/reservoir-dogs",
     "review": "",
-    "apunte": "El atraco casi no se ve: lo importante son sus consecuencias y la desconfianza entre los implicados. El encierro convierte la conversación en arma."
+    "apunte": "El atraco casi no se ve: lo importante son sus consecuencias y la desconfianza entre los implicados. El encierro convierte la conversación en arma.",
+    "screenplay": "Quentin Tarantino"
   },
   {
     "id": 42,
@@ -1049,7 +1091,8 @@
     "synopsis": "Un detective retirado intenta dejar atrás su pasado, pero un antiguo encargo y una mujer misteriosa lo arrastran otra vez a una trama de chantajes y traiciones.",
     "watch": "https://www.justwatch.com/es/pelicula/regreso-al-pasado",
     "review": "",
-    "apunte": "El pasado reaparece cuando un antiguo detective cree haber dejado atrás sus errores. La memoria y la atracción conducen la historia."
+    "apunte": "El pasado reaparece cuando un antiguo detective cree haber dejado atrás sus errores. La memoria y la atracción conducen la historia.",
+    "screenplay": "Daniel Mainwaring"
   },
   {
     "id": 43,
@@ -1057,7 +1100,7 @@
     "country": "USA",
     "year": 2001,
     "director": "John Herzfeld",
-    "actors": "Robert De Niro, Edward Burns",
+    "actors": "Robert De Niro, Edward Burns, Kelsey Grammer, Avery Brooks",
     "poster": "https://peliculas.lavanguardia.com/imagenes/w500/1Mz8cz471FJvQWhOImZuZbwDRp2.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -1074,7 +1117,8 @@
     "synopsis": "Dos asesinos atraídos por la fama mediática convierten sus crímenes en espectáculo. Un policía intenta detenerlos en una Nueva York fascinada por la violencia televisada.",
     "watch": "https://www.justwatch.com/es/pelicula/15-minutes",
     "review": "",
-    "apunte": "La violencia utilizada como espectáculo pone a prueba tanto al investigador como a los medios. La fama funciona como otro móvil delictivo."
+    "apunte": "La violencia utilizada como espectáculo pone a prueba tanto al investigador como a los medios. La fama funciona como otro móvil delictivo.",
+    "screenplay": "John Herzfeld"
   },
   {
     "id": 44,
@@ -1082,7 +1126,7 @@
     "country": "USA",
     "year": 1992,
     "director": "Paul Verhoeven",
-    "actors": "Michael Douglas, Sharon Stone",
+    "actors": "Michael Douglas, Sharon Stone, George Dzundza, Jeanne Tripplehorn",
     "poster": "https://es.web.img2.acsta.net/medias/nmedia/18/76/35/68/20432773.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -1101,7 +1145,8 @@
     "synopsis": "Un policía investiga un asesinato mientras mantiene una relación apasionada con la principal sospechosa, una novelista que parece anticipar los crímenes en sus libros.",
     "watch": "https://www.justwatch.com/es/pelicula/instinto-basico",
     "review": "",
-    "apunte": "El interrogatorio y la seducción se convierten en terrenos igualmente peligrosos. La duda sobre las intenciones marca cada encuentro."
+    "apunte": "El interrogatorio y la seducción se convierten en terrenos igualmente peligrosos. La duda sobre las intenciones marca cada encuentro.",
+    "screenplay": "Joe Eszterhas"
   },
   {
     "id": 45,
@@ -1124,7 +1169,8 @@
     "synopsis": "Un fotógrafo de sucesos en el Nueva York de los años cuarenta retrata la violencia urbana y se implica en un caso que lo acerca a peligrosos intereses criminales.",
     "watch": "https://www.justwatch.com/es/pelicula/the-public-eye",
     "review": "",
-    "apunte": "El fotógrafo observa aquello que otros prefieren ignorar. Su trabajo le acerca a la violencia y al poder de los bajos fondos."
+    "apunte": "El fotógrafo observa aquello que otros prefieren ignorar. Su trabajo le acerca a la violencia y al poder de los bajos fondos.",
+    "screenplay": "Howard Franklin"
   },
   {
     "id": 46,
@@ -1132,7 +1178,7 @@
     "country": "España",
     "year": 1964,
     "director": "F. Fernán Gómez",
-    "actors": "Carlos Larrañaga, Tota Alba, Lina Canalejas",
+    "actors": "Carlos Larrañaga, Tota Alba, Lina Canalejas, Rafaela Aparicio, Jesús Franco",
     "poster": "https://pics.filmaffinity.com/El_extraano_viaje-952241017-large.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -1148,7 +1194,8 @@
     "synopsis": "En un pueblo español de provincias, la desaparición de una mujer desencadena una investigación que revela secretos, resentimientos y un peculiar humor macabro.",
     "watch": "https://www.justwatch.com/es/pelicula/el-extrano-viaje",
     "review": "",
-    "apunte": "El absurdo cotidiano y la convivencia familiar esconden una historia macabra. Su humor nace del contraste entre las apariencias y el horror."
+    "apunte": "El absurdo cotidiano y la convivencia familiar esconden una historia macabra. Su humor nace del contraste entre las apariencias y el horror.",
+    "screenplay": "Pedro Beltrán, Manuel Ruiz Castillo (argumento de Luis García Berlanga)"
   },
   {
     "id": 47,
@@ -1156,7 +1203,7 @@
     "country": "Reino Unido",
     "year": 1962,
     "director": "Terence Young",
-    "actors": "Sean Connery, Ursula Andress, Joseph Wiseman",
+    "actors": "Sean Connery, Ursula Andress, Joseph Wiseman, Bernard Lee, Lois Maxwell",
     "poster": "https://upload.wikimedia.org/wikipedia/ca/thumb/2/2b/007DrNoposter2.jpg/250px-007DrNoposter2.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -1173,7 +1220,8 @@
     "synopsis": "James Bond viaja a Jamaica para investigar la desaparición de un agente británico y descubre una amenaza relacionada con una misteriosa isla.",
     "watch": "https://www.justwatch.com/es/pelicula/agente-007-contra-el-dr-no",
     "review": "",
-    "apunte": "La investigación de Bond introduce una amenaza internacional y una organización clandestina. El espionaje une intriga y aventura."
+    "apunte": "La investigación de Bond introduce una amenaza internacional y una organización clandestina. El espionaje une intriga y aventura.",
+    "screenplay": "Richard Maibaum, Johanna Harwood, Berkely Mather"
   },
   {
     "id": 48,
@@ -1181,7 +1229,7 @@
     "country": "USA",
     "year": 1957,
     "director": "Alexander Mackendrick",
-    "actors": "Burt Lancaster, Tony Curtis",
+    "actors": "Burt Lancaster, Tony Curtis, Susan Harrison, Martin Milner",
     "poster": "https://pics.filmaffinity.com/Chantaje_en_Broadway-343443760-mmed.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -1196,7 +1244,8 @@
     "synopsis": "Un poderoso columnista neoyorquino utiliza a un agente de prensa sin escrúpulos para destruir la relación sentimental de su hermana.",
     "watch": "https://www.justwatch.com/es/pelicula/chantaje-en-broadway",
     "review": "",
-    "apunte": "Una columna periodística se convierte en instrumento de presión y chantaje. El poder de fabricar reputaciones resulta tan peligroso como la violencia."
+    "apunte": "Una columna periodística se convierte en instrumento de presión y chantaje. El poder de fabricar reputaciones resulta tan peligroso como la violencia.",
+    "screenplay": "Clifford Odets, Ernest Lehman"
   },
   {
     "id": 49,
@@ -1204,7 +1253,7 @@
     "country": "USA",
     "year": 1974,
     "director": "Sydney Pollack",
-    "actors": "Robert Mitchum, Ken Takakura",
+    "actors": "Robert Mitchum, Ken Takakura, Keiko Kishi, Brian Keith",
     "poster": "https://media-cache.cinematerial.com/p/500x/cbl44eru/the-yakuza-movie-poster.jpg?v=1456819517",
     "posterAlternativo": "",
     "crime": [
@@ -1221,7 +1270,8 @@
     "synopsis": "Un antiguo militar estadounidense viaja a Japón para rescatar a la hija secuestrada de un amigo. La misión lo enfrenta a un mundo de códigos de honor y crimen organizado.",
     "watch": "https://www.justwatch.com/es/pelicula/yakuza",
     "review": "",
-    "apunte": "El rescate sitúa a un extranjero ante los códigos de la yakuza. Lealtades, deudas y crimen organizado se entrecruzan."
+    "apunte": "El rescate sitúa a un extranjero ante los códigos de la yakuza. Lealtades, deudas y crimen organizado se entrecruzan.",
+    "screenplay": "Paul Schrader, Robert Towne (argumento de Leonard Schrader)"
   },
   {
     "id": 50,
@@ -1229,7 +1279,7 @@
     "country": "USA",
     "year": 1989,
     "director": "Ridley Scott",
-    "actors": "Michael Douglas, Andy Garcia, Ken Takakura",
+    "actors": "Michael Douglas, Andy Garcia, Ken Takakura, Yūsaku Matsuda, Kate Capshaw",
     "poster": "https://m.media-amazon.com/images/M/MV5BNzIzNTAzN2EtNjY2ZC00MmFjLWJjMmEtOTY5MGFlYTgwYWUyXkEyXkFqcGc@._V1_.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -1248,7 +1298,8 @@
     "synopsis": "Dos policías estadounidenses persiguen a un criminal japonés hasta Osaka, donde chocan con la policía local y las organizaciones de la yakuza.",
     "watch": "https://www.justwatch.com/es/pelicula/black-rain",
     "review": "",
-    "apunte": "Dos policías deben trabajar lejos de sus reglas habituales y ante organizaciones criminales distintas. La persecución pone a prueba su colaboración."
+    "apunte": "Dos policías deben trabajar lejos de sus reglas habituales y ante organizaciones criminales distintas. La persecución pone a prueba su colaboración.",
+    "screenplay": "Craig Bolotin, Warren Lewis"
   },
   {
     "id": 51,
@@ -1256,7 +1307,7 @@
     "country": "USA",
     "year": 1957,
     "director": "Sidney Lumet",
-    "actors": "Henry Fonda, Lee J. Cobb, E.G. Marshall",
+    "actors": "Henry Fonda, Lee J. Cobb, E. G. Marshall, Jack Warden, Martin Balsam",
     "poster": "https://m.media-amazon.com/images/M/MV5BYThhOGFhODktNGEwNi00MzY2LTg3YWYtNzAzZTE0MTFlMWQxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -1273,7 +1324,8 @@
     "synopsis": "Doce miembros de un jurado deliberan sobre la culpabilidad de un joven acusado de matar a su padre. La única voz disidente obliga a revisar las pruebas y los prejuicios.",
     "watch": "https://www.justwatch.com/es/pelicula/12-hombres-sin-piedad",
     "review": "",
-    "apunte": "Una deliberación sin acción exterior demuestra la fuerza dramática de los testimonios y los prejuicios. La duda razonable organiza todo el relato."
+    "apunte": "Una deliberación sin acción exterior demuestra la fuerza dramática de los testimonios y los prejuicios. La duda razonable organiza todo el relato.",
+    "screenplay": "Reginald Rose"
   },
   {
     "id": 52,
@@ -1281,7 +1333,7 @@
     "country": "USA",
     "year": 1957,
     "director": "Billy Wilder",
-    "actors": "Tyrone Power, Marlene Dietrich, Charles Laughton",
+    "actors": "Tyrone Power, Marlene Dietrich, Charles Laughton, Elsa Lanchester, John Williams",
     "poster": "https://mx.web.img3.acsta.net/pictures/14/10/22/14/50/588346.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -1296,7 +1348,8 @@
     "synopsis": "Un hombre es acusado de asesinar a una viuda adinerada. Su defensa depende de una testigo sorprendente y de los giros de un juicio lleno de engaños.",
     "watch": "https://www.justwatch.com/es/pelicula/testigo-de-cargo",
     "review": "",
-    "apunte": "Cada declaración parece modificar el sentido del caso. La película convierte el juicio en una sucesión de trampas, apariencias y sorpresas."
+    "apunte": "Cada declaración parece modificar el sentido del caso. La película convierte el juicio en una sucesión de trampas, apariencias y sorpresas.",
+    "screenplay": "Billy Wilder, Harry Kurnitz (adaptación de Larry Marcus)"
   },
   {
     "id": 53,
@@ -1304,7 +1357,7 @@
     "country": "USA",
     "year": 2001,
     "director": "David Lynch",
-    "actors": "Naomi Watts, Laura Harring",
+    "actors": "Naomi Watts, Laura Harring, Justin Theroux, Ann Miller",
     "poster": "https://www.otraparte.org/wp-content/uploads/mulholland-drive-1.jpg",
     "posterAlternativo": "",
     "crime": [
@@ -1319,7 +1372,8 @@
     "synopsis": "Una mujer llega a Los Ángeles para convertirse en actriz y conoce a otra que ha perdido la memoria. Su búsqueda de respuestas se transforma en una historia de identidades y sueños inquietantes.",
     "watch": "https://www.justwatch.com/es/pelicula/mulholland-drive",
     "review": "",
-    "apunte": "La búsqueda de identidad se descompone en enigmas, deseos y sueños. Lynch rehúye una explicación sencilla para construir su misterio."
+    "apunte": "La búsqueda de identidad se descompone en enigmas, deseos y sueños. Lynch rehúye una explicación sencilla para construir su misterio.",
+    "screenplay": "David Lynch"
   },
   {
     "id": 54,
@@ -1345,7 +1399,8 @@
     "synopsis": "En la estación ferroviaria de una pequeña localidad, varios viajeros comentan con inquietud los crímenes de un asesino en serie que actúa en los alrededores. Mientras la policía lo busca, un periodista conversa con los pasajeros, entre sospechas y secretos.",
     "watch": "https://www.justwatch.com/es/pelicula/deux-heures-a-tuer",
     "review": "",
-    "apunte": "Una estación y unos viajeros que apenas se conocen ofrecen el escenario ideal para la sospecha. El miedo al asesino contamina cada conversación."
+    "apunte": "Una estación y unos viajeros que apenas se conocen ofrecen el escenario ideal para la sospecha. El miedo al asesino contamina cada conversación.",
+    "screenplay": "Bernard Dimey, Vahé Katcha"
   },
   {
     "id": 55,
@@ -1371,6 +1426,7 @@
     "synopsis": "Tres casos independientes reúnen a tres célebres detectives de la literatura criminal: el comisario Maigret investiga un asesinato relacionado con el testimonio de un monaguillo; el inspector Wens se enfrenta a una coartada sospechosa; y el agente Lemmy Caution intenta frustrar un secuestro.",
     "watch": "https://www.justwatch.com/es/buscar?q=tres+momentos+de+angustia",
     "review": "",
-    "apunte": "Tres detectives literarios, tres casos y distintas maneras de investigar. La estructura episódica permite recorrer varias vertientes del policíaco clásico."
+    "apunte": "Tres detectives literarios, tres casos y distintas maneras de investigar. La estructura episódica permite recorrer varias vertientes del policíaco clásico.",
+    "screenplay": "Jacques Companéez, André Tabet"
   }
 ]
