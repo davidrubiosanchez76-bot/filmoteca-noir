@@ -487,7 +487,8 @@
     "poster": "https://m.media-amazon.com/images/S/pv-target-images/c2c00f97df9c678a15205f05b2030ee77eb2b953ad4e30601ef8bef55cb3b89d.jpg",
     "posterAlternativo": "",
     "crime": [
-      "mafia"
+      "asesinato",
+      "caza"
     ],
     "tone": [
       "psicologico"
@@ -511,7 +512,7 @@
     "poster": "https://pics.filmaffinity.com/Bullitt-157088363-large.jpg",
     "posterAlternativo": "",
     "crime": [
-      "mafia"
+      "asesinato"
     ],
     "tone": [
       "thriller",
@@ -540,8 +541,7 @@
       "caza"
     ],
     "tone": [
-      "thriller",
-      "investigacion"
+      "thriller"
     ],
     "genres": [
       "Policíaco"
@@ -722,8 +722,7 @@
     ],
     "tone": [
       "erotico",
-      "psicologico",
-      "thriller"
+      "psicologico"
     ],
     "genres": [
       "Neo-noir",
@@ -1056,7 +1055,6 @@
       "atraco"
     ],
     "tone": [
-      "humor",
       "thriller"
     ],
     "genres": [
@@ -1079,7 +1077,7 @@
     "poster": "https://pics.filmaffinity.com/out_of_the_past-955399232-large.jpg",
     "posterAlternativo": "",
     "crime": [
-      "desaparicion"
+      "asesinato"
     ],
     "tone": [
       "investigacion"
@@ -1211,8 +1209,7 @@
       "conspiracion"
     ],
     "tone": [
-      "thriller",
-      "investigacion"
+      "thriller"
     ],
     "genres": [
       "Cine de espías"
@@ -1360,9 +1357,7 @@
     "actors": "Naomi Watts, Laura Harring, Justin Theroux, Ann Miller",
     "poster": "https://www.otraparte.org/wp-content/uploads/mulholland-drive-1.jpg",
     "posterAlternativo": "",
-    "crime": [
-      "asesinato"
-    ],
+    "crime": [],
     "tone": [
       "psicologico"
     ],
@@ -1389,7 +1384,6 @@
     ],
     "tone": [
       "investigacion",
-      "psicologico",
       "thriller"
     ],
     "genres": [
@@ -1416,8 +1410,7 @@
       "desaparicion"
     ],
     "tone": [
-      "investigacion",
-      "thriller"
+      "investigacion"
     ],
     "genres": [
       "Cine de detectives",
