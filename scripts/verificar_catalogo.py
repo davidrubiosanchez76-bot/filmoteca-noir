@@ -11,7 +11,7 @@ G={'Cine negro clásico','Policíaco','Cine de detectives','Thriller criminal','
 err=[];seen=set()
 for i,f in enumerate(films):
  name=f.get('title','SIN TÍTULO')
- for field in ('title','country','year','director','actors','synopsis','poster','watch','crime','tone','genres'):
+ for field in ('title','country','year','director','actors','screenplay','synopsis','poster','watch','tone','genres'):
   if not f.get(field):err.append(f'{name}: campo vacío {field}')
  if f.get('id')!=i:err.append(f'{name}: id incorrecto {f.get("id")} (posición {i})')
  key=(name.casefold(),f.get('year'))
@@ -21,6 +21,11 @@ for i,f in enumerate(films):
   values=f.get(field,[])
   if not isinstance(values,list):err.append(f'{name}: {field} no es lista');continue
   err.extend(f'{name}: {field} contiene etiqueta desconocida: {v}' for v in values if v not in allowed)
+ if not 0<=len(f.get('crime',[]))<=3:err.append(f'{name}: trama con un máximo de tres etiquetas')
+ if not 1<=len(f.get('tone',[]))<=3:err.append(f'{name}: enfoque con una a tres etiquetas')
+ for field in ('crime','tone'):
+  vals=f.get(field,[])
+  if isinstance(vals,list) and len(vals)!=len(set(vals)):err.append(f'{name}: etiquetas repetidas en {field}')
  if not 1<=len(f.get('genres',[]))<=3:err.append(f'{name}: debe tener género principal y un máximo de dos secundarios')
  if len(f.get('genres',[]))!=len(set(f.get('genres',[]))):err.append(f'{name}: etiquetas de género duplicadas')
  if urlsplit(f.get('poster','')).scheme!='https':err.append(f'{name}: URL de cartel inválida')
