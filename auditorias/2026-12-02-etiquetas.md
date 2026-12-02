@@ -131,3 +131,8 @@ Fuentes de contraste de los casos fronterizos:
 - Los 56 enlaces siguen siendo de JustWatch y se conservan guion, reparto y género.
 - No se requiere sustituir el HTML de Blogger: se mantienen las mismas claves internas `crime` y `tone`. Las fichas se actualizan cuando Blogger vuelve a cargar el JSON.
 - **Alcance de prueba:** auditoría de contenido y comprobación estructural de GitHub, no prueba visual en navegador real del Blogger publicado.
+
+
+## Rectificación editorial posterior — Dos horas para matar (2/12/2026)
+
+Tras revisar el predominio del *huis clos* de la sala de espera y las relaciones de recelo entre los viajeros, se corrige la asignación del enfoque de **Dos horas para matar**. Se sustituye **Tensión y acción** por **Tensión psicológica**, manteniendo **Investigación criminal** como enfoque secundario por la pesquisa del periodista. Resultado: `tone: ["psicologico","investigacion"]`; trama `crime: ["asesino"]` intacta. Esta rectificación prevalece sobre la fila y explicación de la auditoría inicial, que reflejan el estado histórico del primer pase. Respaldo: [*Le Monde*, 30/08/1998](https://www.lemonde.fr/archives/article/1998/08/30/mais-qui-etait-yvan-govar_3667518_1819218.html); [*Cinergie*, análisis del filme](https://www.cinergie.be/article/saga-yvan-govar-iv-belfilm).
