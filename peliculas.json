@@ -1421,5 +1421,30 @@
     "review": "",
     "apunte": "Tres detectives literarios, tres casos y distintas maneras de investigar. La estructura episódica permite recorrer varias vertientes del policíaco clásico.",
     "screenplay": "Jacques Companéez, André Tabet"
+  },
+  {
+    "id": 56,
+    "title": "MUERTE ENTRE LAS FLORES",
+    "country": "USA",
+    "year": 1990,
+    "director": "Joel Coen, Ethan Coen",
+    "actors": "Gabriel Byrne, Marcia Gay Harden, John Turturro, Albert Finney, Jon Polito, J. E. Freeman, Steve Buscemi",
+    "poster": "https://es.web.img3.acsta.net/c_310_420/medias/nmedia/18/67/73/51/20077943.jpg",
+    "posterAlternativo": "https://cdn.sincroguia.tv/uploads/programs/m/u/e/muerte-entre-las-flores-poster-17231_SPA-37_V.jpg",
+    "crime": [
+      "mafia"
+    ],
+    "tone": [
+      "psicologico"
+    ],
+    "genres": [
+      "Gánsteres",
+      "Neo-noir"
+    ],
+    "synopsis": "En una ciudad estadounidense durante la Ley Seca, Tom Reagan, consejero de un poderoso jefe mafioso, queda atrapado entre bandas rivales cuando una disputa amorosa amenaza con desatar una guerra. Las alianzas y la lealtad se convierten en terrenos peligrosos.",
+    "watch": "https://www.justwatch.com/es/pelicula/muerte-entre-las-flores",
+    "review": "",
+    "apunte": "Los hermanos Coen reinterpretan el cine de gánsteres a través de alianzas inestables, traiciones y negociaciones de poder. Tom se abre paso entre intereses enfrentados utilizando más la astucia que la fuerza: un neo-noir donde el cálculo y la desconfianza dominan el relato.",
+    "screenplay": "Joel Coen, Ethan Coen"
   }
 ]
