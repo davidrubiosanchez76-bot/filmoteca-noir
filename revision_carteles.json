@@ -1,7 +1,7 @@
 {
-  "revisado_utc": "2026-11-30T09:02:03.926701+00:00",
+  "revisado_utc": "2026-12-07T09:02:23.105182+00:00",
   "advertencia": "403/429 pueden ser bloqueos a robots, no prueban que la imagen no aparezca en el navegador.",
-  "total": 56,
+  "total": 57,
   "resultados": [
     {
       "pelicula": "EL PADRINO",
@@ -22,10 +22,10 @@
     {
       "pelicula": "BULLET TRAIN",
       "url": "https://upload.wikimedia.org/wikipedia/pt/thumb/0/08/Bullet_train_filme.jpg/250px-Bullet_train_filme.jpg",
-      "estado": "bloqueado_o_antibot",
-      "http": "429",
-      "tipo": "",
-      "detalle": "Too Many Requests (015d12c)"
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
     },
     {
       "pelicula": "The Last Stop in Yuma County",
@@ -126,18 +126,18 @@
     {
       "pelicula": "LA NOCHE DEL CAZADOR",
       "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQoKus50TVlBlSFlo_3bwB-0oNL35PsZH4bg&s",
-      "estado": "ok",
-      "http": "200",
-      "tipo": "image/jpeg",
-      "detalle": ""
+      "estado": "no_encontrado",
+      "http": "404",
+      "tipo": "",
+      "detalle": "Not Found"
     },
     {
       "pelicula": "SED DE MAL",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Touch_of_Evil_%281958_poster%29.jpg",
-      "estado": "bloqueado_o_antibot",
-      "http": "429",
-      "tipo": "",
-      "detalle": "Too Many Requests (015d12c)"
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
     },
     {
       "pelicula": "PSICOSIS",
@@ -385,7 +385,7 @@
       "estado": "bloqueado_o_antibot",
       "http": "429",
       "tipo": "",
-      "detalle": "Too Many Requests (015d12c)"
+      "detalle": "Too many requests (f061ab2)"
     },
     {
       "pelicula": "CHANTAJE EN BROADWAY",
@@ -446,6 +446,14 @@
     {
       "pelicula": "TRES MOMENTOS DE ANGUSTIA",
       "url": "https://pics.filmaffinity.com/brelan_d_as-386034498-large.jpg",
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
+    },
+    {
+      "pelicula": "MUERTE ENTRE LAS FLORES",
+      "url": "https://es.web.img3.acsta.net/c_310_420/medias/nmedia/18/67/73/51/20077943.jpg",
       "estado": "ok",
       "http": "200",
       "tipo": "image/jpeg",
