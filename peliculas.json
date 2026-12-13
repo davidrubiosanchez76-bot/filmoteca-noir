@@ -1446,5 +1446,30 @@
     "review": "",
     "apunte": "Los hermanos Coen reinterpretan el cine de gánsteres a través de alianzas inestables, traiciones y negociaciones de poder. Tom se abre paso entre intereses enfrentados utilizando más la astucia que la fuerza: un neo-noir donde el cálculo y la desconfianza dominan el relato.",
     "screenplay": "Joel Coen, Ethan Coen"
+  },
+  {
+    "id": 57,
+    "title": "UN CADÁVER A LOS POSTRES",
+    "country": "USA",
+    "year": 1976,
+    "director": "Robert Moore",
+    "actors": "Peter Falk, Peter Sellers, David Niven, Maggie Smith, Alec Guinness, Truman Capote, Elsa Lanchester, Eileen Brennan, James Coco, James Cromwell",
+    "poster": "https://images.justwatch.com/poster/9219096/s718/un-cadaver-a-los-postres.jpg",
+    "posterAlternativo": "https://cdn.sincroguia.tv/storage/19314/c_murder_by_death_1976_2.jpeg",
+    "crime": [
+      "asesinato"
+    ],
+    "tone": [
+      "humor"
+    ],
+    "genres": [
+      "Comedia negra",
+      "Cine de detectives"
+    ],
+    "synopsis": "Un excéntrico millonario invita a cinco célebres detectives a cenar en una mansión aislada y les anuncia que esa noche se cometerá un asesinato. El invitado que resuelva el enigma recibirá una fortuna, pero las pistas y los sospechosos desbordan todas las convenciones del género.",
+    "watch": "https://www.justwatch.com/es/pelicula/un-cadaver-a-los-postres",
+    "review": "",
+    "apunte": "Neil Simon reúne caricaturas de los grandes detectives literarios en una parodia del misterio de salón. La investigación y sus reglas se convierten en el blanco de un humor negro teatral y disparatado; el crimen es el motor del juego, no una aventura de acción.",
+    "screenplay": "Neil Simon"
   }
 ]
