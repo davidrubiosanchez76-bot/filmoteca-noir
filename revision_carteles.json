@@ -1,7 +1,7 @@
 {
-  "revisado_utc": "2026-12-07T09:02:23.105182+00:00",
+  "revisado_utc": "2026-12-15T03:55:53.989022+00:00",
   "advertencia": "403/429 pueden ser bloqueos a robots, no prueban que la imagen no aparezca en el navegador.",
-  "total": 57,
+  "total": 58,
   "resultados": [
     {
       "pelicula": "EL PADRINO",
@@ -22,10 +22,10 @@
     {
       "pelicula": "BULLET TRAIN",
       "url": "https://upload.wikimedia.org/wikipedia/pt/thumb/0/08/Bullet_train_filme.jpg/250px-Bullet_train_filme.jpg",
-      "estado": "ok",
-      "http": "200",
-      "tipo": "image/jpeg",
-      "detalle": ""
+      "estado": "bloqueado_o_antibot",
+      "http": "429",
+      "tipo": "",
+      "detalle": "Too Many Requests (015d12c)"
     },
     {
       "pelicula": "The Last Stop in Yuma County",
@@ -134,10 +134,10 @@
     {
       "pelicula": "SED DE MAL",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Touch_of_Evil_%281958_poster%29.jpg",
-      "estado": "ok",
-      "http": "200",
-      "tipo": "image/jpeg",
-      "detalle": ""
+      "estado": "bloqueado_o_antibot",
+      "http": "429",
+      "tipo": "",
+      "detalle": "Too Many Requests (015d12c)"
     },
     {
       "pelicula": "PSICOSIS",
@@ -352,7 +352,7 @@
       "url": "https://peliculas.lavanguardia.com/imagenes/w500/1Mz8cz471FJvQWhOImZuZbwDRp2.jpg",
       "estado": "ok",
       "http": "200",
-      "tipo": "image/jpeg",
+      "tipo": "image/webp",
       "detalle": ""
     },
     {
@@ -385,7 +385,7 @@
       "estado": "bloqueado_o_antibot",
       "http": "429",
       "tipo": "",
-      "detalle": "Too many requests (f061ab2)"
+      "detalle": "Too Many Requests (015d12c)"
     },
     {
       "pelicula": "CHANTAJE EN BROADWAY",
@@ -454,6 +454,14 @@
     {
       "pelicula": "MUERTE ENTRE LAS FLORES",
       "url": "https://es.web.img3.acsta.net/c_310_420/medias/nmedia/18/67/73/51/20077943.jpg",
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
+    },
+    {
+      "pelicula": "UN CADÁVER A LOS POSTRES",
+      "url": "https://images.justwatch.com/poster/9219096/s718/un-cadaver-a-los-postres.jpg",
       "estado": "ok",
       "http": "200",
       "tipo": "image/jpeg",
