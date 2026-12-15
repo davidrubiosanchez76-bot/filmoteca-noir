@@ -1471,5 +1471,30 @@
     "review": "",
     "apunte": "Neil Simon reúne caricaturas de los grandes detectives literarios en una parodia del misterio de salón. La investigación y sus reglas se convierten en el blanco de un humor negro teatral y disparatado; el crimen es el motor del juego, no una aventura de acción.",
     "screenplay": "Neil Simon"
+  },
+  {
+    "id": 58,
+    "title": "TESTIGO ACCIDENTAL",
+    "country": "USA",
+    "year": 1952,
+    "director": "Richard Fleischer",
+    "actors": "Charles McGraw, Marie Windsor, Jacqueline White, Gordon Gebert, Queenie Leonard, David Clarke, Peter Virgo, Don Beddoe",
+    "poster": "",
+    "posterAlternativo": "",
+    "crime": [
+      "mafia"
+    ],
+    "tone": [
+      "thriller"
+    ],
+    "genres": [
+      "Cine negro clásico",
+      "Thriller criminal"
+    ],
+    "synopsis": "Un policía escolta a la viuda de un gánster en un tren hacia Los Ángeles, donde debe declarar contra la organización criminal. Durante el viaje, la amenaza de los perseguidores y las identidades inciertas complican su misión.",
+    "watch": "https://www.justwatch.com/es/pelicula/testigo-accidental",
+    "review": "",
+    "apunte": "Fleischer aprovecha el espacio cerrado del tren para construir un relato de serie B de extraordinaria concisión, basado en la desconfianza y la tensión.",
+    "screenplay": "Earl Felton (argumento de Martin Goldsmith y Jack Leonard)"
   }
 ]
