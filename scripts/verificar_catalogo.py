@@ -6,7 +6,7 @@ from urllib.parse import urlsplit
 p=Path(__file__).resolve().parents[1]/'peliculas.json'
 films=json.loads(p.read_text(encoding='utf-8'))
 C={'asesino','atraco','familiar','corrupcion','conspiracion','mafia','venganza','desaparicion','caza','asesinato','espionaje'}
-T={'thriller','investigacion','psicologico','humor','erotico','judicial'}
+T={'thriller','investigacion','psicologico','humor','erotico','judicial','futurista'}
 G={'Cine negro clásico','Policíaco','Cine de detectives','Thriller criminal','Neo-noir','Gánsteres','Cine de atracos','Cine de espías','Comedia negra','Drama judicial'}
 err=[];seen=set()
 for i,f in enumerate(films):
