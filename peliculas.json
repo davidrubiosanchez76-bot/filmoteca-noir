@@ -1496,5 +1496,31 @@
     "review": "",
     "apunte": "Fleischer aprovecha el espacio cerrado del tren para construir un relato de serie B de extraordinaria concisión, basado en la desconfianza y la tensión.",
     "screenplay": "Earl Felton (argumento de Martin Goldsmith y Jack Leonard)"
+  },
+  {
+    "id": 59,
+    "title": "ATMÓSFERA CERO",
+    "country": "Reino Unido",
+    "year": 1981,
+    "director": "Peter Hyams",
+    "actors": "Sean Connery, Peter Boyle, Frances Sternhagen, James B. Sikking, Kika Markham, Clarke Peters, Steven Berkoff",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWYyNTFiYWUtOGViNS00ZDRkLThlMGMtN2VhZTBlMDc5N2Y5XkEyXkFqcGc%40._V1_.jpg",
+    "posterAlternativo": "https://peliculas.lavanguardia.com/imagenes/w500/253tPnAuC8RZKQvWhBoEPt4iSBR.jpg",
+    "crime": [
+      "corrupcion"
+    ],
+    "tone": [
+      "investigacion",
+      "thriller"
+    ],
+    "genres": [
+      "Policíaco",
+      "Thriller criminal"
+    ],
+    "synopsis": "En una colonia minera de Ío, luna de Júpiter, un agente de la ley investiga las extrañas muertes de varios trabajadores. Su pesquisa descubre una peligrosa droga utilizada para aumentar la productividad y lo enfrenta a intereses dispuestos a silenciarlo.",
+    "watch": "https://www.justwatch.com/es/pelicula/outland",
+    "review": "",
+    "apunte": "Peter Hyams traslada el esquema de Solo ante el peligro a una explotación minera espacial. Bajo el decorado de ciencia ficción late un relato policíaco sobre narcotráfico, corrupción y un representante de la ley aislado frente a quienes controlan la colonia. La investigación conduce a un enfrentamiento de supervivencia.",
+    "screenplay": "Peter Hyams"
   }
 ]
