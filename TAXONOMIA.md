@@ -60,6 +60,7 @@ Asignar hasta tres tramas solo si cada una está justificada; **cero tramas** es
 - `humor` — **Humor negro**.
 - `erotico` — **Erotismo y suspense**.
 - `judicial` — **Juicios y tribunales**.
+- `futurista` — **Futurista**: el relato negrocriminal se desarrolla en una realidad futura, tecnológica o de ciencia ficción claramente central en la ambientación. No se asigna a una película simplemente por su estética oscura ni a un relato de superhéroes ambientado en el presente. Ejemplos iniciales: *Blade Runner* y *Atmósfera cero*. *The Batman* no se etiqueta automáticamente como futurista.
 
 Las etiquetas deben reflejar un tratamiento **dominante o claramente importante**. Dejar una sola etiqueta es mejor que asignar otras por completar.
 
@@ -70,3 +71,8 @@ Cada objeto JSON incluye **`screenplay`** (guionista/s del film) y **`actors`** 
 Como contraste de créditos históricos de títulos menos conocidos: [Dos horas para matar — Première](https://www.premiere.fr/film/deux-heures-a-tuer/), [Tres momentos de angustia — AlloCiné](https://www.allocine.fr/film/fichefilm-37182/casting/), [El extraño viaje — ICAA](https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/GetPdf?Pelicula=307550), [Atraco perfecto — Cinémathèque française](https://www.cinematheque.fr/expositions-virtuelles/kubrick/item.php?id=3&lang=en).
 
 **Control:** ejecutar `scripts/verificar_catalogo.py` tras cada alta o corrección para vigilar etiquetas permitidas, créditos y enlace JustWatch.
+
+
+## Recomendador: filtros opcionales
+
+La persona puede seleccionar solo una trama, solo un enfoque (incluido Futurista), o ambos. Sin ninguna selección el botón permanece desactivado; la coincidencia entre dos filtros es una intersección. Se evita exigir una trama para encontrar todas las películas futuristas. Se conservan las diez categorías de género.
