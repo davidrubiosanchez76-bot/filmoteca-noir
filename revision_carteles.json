@@ -1,7 +1,7 @@
 {
-  "revisado_utc": "2026-12-15T03:55:53.989022+00:00",
+  "revisado_utc": "2026-12-21T17:00:33.590326+00:00",
   "advertencia": "403/429 pueden ser bloqueos a robots, no prueban que la imagen no aparezca en el navegador.",
-  "total": 58,
+  "total": 61,
   "resultados": [
     {
       "pelicula": "EL PADRINO",
@@ -22,10 +22,10 @@
     {
       "pelicula": "BULLET TRAIN",
       "url": "https://upload.wikimedia.org/wikipedia/pt/thumb/0/08/Bullet_train_filme.jpg/250px-Bullet_train_filme.jpg",
-      "estado": "bloqueado_o_antibot",
-      "http": "429",
-      "tipo": "",
-      "detalle": "Too Many Requests (015d12c)"
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
     },
     {
       "pelicula": "The Last Stop in Yuma County",
@@ -125,19 +125,19 @@
     },
     {
       "pelicula": "LA NOCHE DEL CAZADOR",
-      "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQoKus50TVlBlSFlo_3bwB-0oNL35PsZH4bg&s",
-      "estado": "no_encontrado",
-      "http": "404",
-      "tipo": "",
-      "detalle": "Not Found"
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/The_Night_of_the_Hunter_%281955_poster%29.jpg",
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
     },
     {
       "pelicula": "SED DE MAL",
       "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Touch_of_Evil_%281958_poster%29.jpg",
-      "estado": "bloqueado_o_antibot",
-      "http": "429",
-      "tipo": "",
-      "detalle": "Too Many Requests (015d12c)"
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
     },
     {
       "pelicula": "PSICOSIS",
@@ -385,7 +385,7 @@
       "estado": "bloqueado_o_antibot",
       "http": "429",
       "tipo": "",
-      "detalle": "Too Many Requests (015d12c)"
+      "detalle": "Too many requests (f061ab2)"
     },
     {
       "pelicula": "CHANTAJE EN BROADWAY",
@@ -462,6 +462,30 @@
     {
       "pelicula": "UN CADÁVER A LOS POSTRES",
       "url": "https://images.justwatch.com/poster/9219096/s718/un-cadaver-a-los-postres.jpg",
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
+    },
+    {
+      "pelicula": "TESTIGO ACCIDENTAL",
+      "url": "https://pics.filmaffinity.com/The_Narrow_Margin-266539765-large.jpg",
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
+    },
+    {
+      "pelicula": "ATMÓSFERA CERO",
+      "url": "https://m.media-amazon.com/images/M/MV5BZWYyNTFiYWUtOGViNS00ZDRkLThlMGMtN2VhZTBlMDc5N2Y5XkEyXkFqcGc%40._V1_.jpg",
+      "estado": "ok",
+      "http": "200",
+      "tipo": "image/jpeg",
+      "detalle": ""
+    },
+    {
+      "pelicula": "LOS SOBORNADOS",
+      "url": "https://www.ecartelera.com/carteles/200/256/001_vix3qm.jpg",
       "estado": "ok",
       "http": "200",
       "tipo": "image/jpeg",
