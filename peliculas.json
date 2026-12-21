@@ -1524,5 +1524,34 @@
     "review": "",
     "apunte": "Peter Hyams traslada el esquema de Solo ante el peligro a una explotación minera espacial. Bajo el decorado de ciencia ficción late un relato policíaco sobre narcotráfico, corrupción y un representante de la ley aislado frente a quienes controlan la colonia. La investigación conduce a un enfrentamiento de supervivencia.",
     "screenplay": "Peter Hyams"
+  },
+  {
+    "id": 60,
+    "title": "LOS SOBORNADOS",
+    "country": "USA",
+    "year": 1953,
+    "director": "Fritz Lang",
+    "actors": "Glenn Ford, Gloria Grahame, Jocelyn Brando, Alexander Scourby, Lee Marvin, Jeanette Nolan",
+    "poster": "https://www.ecartelera.com/carteles/200/256/001_p.jpg",
+    "posterAlternativo": "https://www.impawards.com/1953/posters/big_heat_ver6.jpg",
+    "crime": [
+      "corrupcion",
+      "mafia",
+      "venganza"
+    ],
+    "tone": [
+      "investigacion",
+      "thriller"
+    ],
+    "genres": [
+      "Cine negro clásico",
+      "Policíaco",
+      "Gánsteres"
+    ],
+    "synopsis": "El sargento Dave Bannion investiga el suicidio de un compañero y descubre una red de corrupción que protege al crimen organizado. Presionado para abandonar el caso, continúa su búsqueda de la verdad, hasta convertir la pesquisa en una cuestión personal.",
+    "watch": "https://www.justwatch.com/es/pelicula/los-sobornados",
+    "review": "",
+    "apunte": "Lang enfrenta la integridad del policía a una ciudad en la que el poder criminal y las instituciones se confunden. El progresivo deslizamiento de Bannion hacia la venganza y la vulnerabilidad de Debby Marsh convierten la investigación en una indagación sobre los límites morales de la justicia. Adaptación de la novela homónima de William P. McGivern.",
+    "screenplay": "Sydney Boehm"
   }
 ]
